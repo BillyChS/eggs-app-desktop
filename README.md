@@ -9,6 +9,8 @@ credit sales, partial payments (abonos), expenses, and summaries in Costa Rican 
 machine, with no cloud and no accounts. The project is at the scaffold stage: the desktop shell, the API host with a
 health endpoint, the React UI, tests, and CI are in place; the business features are not built yet.
 
+📘 **Technical manual:** [docs/manual](docs/manual) — architecture, business rules, API, tests and CI/CD (67 pages).
+
 ## Architecture
 
 A WPF window hosts WebView2, which shows the React UI. An ASP.NET Core API runs in-process on `127.0.0.1`
